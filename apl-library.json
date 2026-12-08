@@ -1,0 +1,20 @@
+{
+  "name": "openshift_cluster_management_python_wrapper",
+  "package": "openshift-cluster-management-python-wrapper",
+  "version": "1.0.0",
+  "title": "مكتبة openshift_cluster_management_python_wrapper للغة APL",
+  "description": "مكتبة ocm_python_wrapper للغة APL. كلمات عربية للغة APL تلف حزمة ocm_python_wrapper.",
+  "entry": "openshift_cluster_management_python_wrapper_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openshift-cluster-management-python-wrapper"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openshift_cluster_management_python_wrapper"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openshift_cluster_management_python_wrapper"
+}
